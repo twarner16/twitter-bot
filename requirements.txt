@@ -1,0 +1,10 @@
+anthropic
+tweepy
+yfinance
+feedparser
+apscheduler
+python-dotenv
+requests
+pandas
+pytz
+matplotlib
